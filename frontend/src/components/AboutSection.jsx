@@ -2,10 +2,11 @@ import React from 'react';
 
 export default function AboutSection() {
   const factPills = [
-    { emoji: '🎓', label: 'B.S. in Computer Science & Digital Arts' },
-    { emoji: '💼', label: 'Ex-Intern @ Pixar Animation & Epic Games' },
-    { emoji: '🎬', label: 'Creator of Ash and Echo Anime Series' },
-    { emoji: '📍', label: 'San Francisco, CA / Open to Remote' },
+    { emoji: '🎓', label: 'B.Tech in CSE (Data Science & AI/ML) @ TMU (CGPA 7.75)' },
+    { emoji: '💼', label: 'Ex-AI/ML Intern @ Infosys & Web Dev @ Oasis Infobyte' },
+    { emoji: '📜', label: 'Oracle AI Foundation & NPTEL Safe AI Certified (2025)' },
+    { emoji: '🎬', label: 'Creator of Ash & Echo 3D Anime Series' },
+    { emoji: '📍', label: 'India / Open to Global Remote & Onsite Roles' },
   ];
 
   return (
@@ -85,7 +86,7 @@ export default function AboutSection() {
               gridColumn: '5 / span 8',
               display: 'flex',
               flexDirection: 'column',
-              gap: '1.75rem',
+              gap: '1.5rem',
             }}
           >
             <p
@@ -95,7 +96,7 @@ export default function AboutSection() {
                 color: '#F3ECE0',
               }}
             >
-              I am a software engineer and 3D animator operating at the intersection of high-throughput computer systems and cinematic visual arts. My work spans building distributed real-time web infrastructure, WebGL rendering engines, and directing original 3D animated character films.
+              I am a Full-Stack Developer and AI/ML Engineer pursuing my B.Tech in Computer Science & Engineering (Data Science & AI/ML) at Teerthanker Mahaveer University (CGPA 7.75). I specialize in bridging high-performance MERN stack web architectures with applied machine learning (NLP, computer vision) and creative 3D animation.
             </p>
 
             <p
@@ -105,7 +106,7 @@ export default function AboutSection() {
                 color: '#A69C8E',
               }}
             >
-              Whether engineering scalable full-stack applications like Ticket Bazar or tweaking custom cel-shaders for 3D anime sequences, I focus on performance, meticulous UI typography, and creating digital experiences that leave a lasting impression.
+              Having engineered custom Named Entity Recognition models at <strong>Infosys</strong> and full-stack transaction platforms at <strong>Oasis Infobyte</strong>, I own problems end-to-end — from database schema design and authentication to model fine-tuning (BERT, SpaCy, YOLO) and cloud deployment.
             </p>
 
             {/* Row of Fact Pills with Emoji */}

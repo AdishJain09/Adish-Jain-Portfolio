@@ -1,22 +1,22 @@
 import React from 'react';
-import { Cpu, Terminal, Palette, Box } from 'lucide-react';
+import { Cpu, Terminal, Brain, Palette } from 'lucide-react';
 
 export default function SkillsSection() {
   const skillCategories = [
     {
-      category: 'Software & Systems',
+      category: 'Web & Full-Stack Systems',
       icon: <Terminal size={18} style={{ color: '#C9A227' }} />,
-      skills: ['React', 'TypeScript', 'Node.js', 'Python', 'C++', 'Rust', 'PostgreSQL', 'Redis', 'WebSockets', 'Docker'],
+      skills: ['React', 'Node.js', 'Express', 'MongoDB', 'REST APIs', 'JWT Auth', 'Razorpay Webhooks', 'node-cron', 'JavaScript', 'C++', 'C', 'Java', 'SQL'],
     },
     {
-      category: 'Graphics & WebGL',
-      icon: <Cpu size={18} style={{ color: '#C9A227' }} />,
-      skills: ['WebGL 2.0', 'Three.js', 'GLSL / HLSL', 'WebGPU', 'Canvas API', 'GPU Shaders', 'Raymarching'],
+      category: 'AI / ML & Computer Vision',
+      icon: <Brain size={18} style={{ color: '#C9A227' }} />,
+      skills: ['Python', 'Transformers (BERT)', 'SpaCy NLP', 'YOLO', 'OpenCV Vision', 'TensorFlow', 'Scikit-learn', 'NLTK', 'Pandas', 'NumPy', 'Flask API'],
     },
     {
-      category: '3D Animation & Film',
-      icon: <Box size={18} style={{ color: '#C9A227' }} />,
-      skills: ['Blender 4.2', 'Autodesk Maya', 'Unreal Engine 5', 'Character Rigging', 'Geometry Nodes', 'Cel Shading', 'Substance Painter'],
+      category: 'Data Analytics & Creative Tech',
+      icon: <Palette size={18} style={{ color: '#C9A227' }} />,
+      skills: ['Power BI', 'EDA & Analytics', 'Blender 4.2', 'Maya', 'Unreal Engine 5', 'Character Rigging', 'Git', 'Agile Workflows'],
     },
   ];
 
@@ -54,7 +54,7 @@ export default function SkillsSection() {
               letterSpacing: '-0.02em',
             }}
           >
-            Skills & Stack
+            Skills & Expertise
           </h2>
         </div>
 

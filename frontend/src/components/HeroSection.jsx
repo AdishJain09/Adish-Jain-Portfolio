@@ -122,7 +122,7 @@ export default function HeroSection({ activeMode, setActiveMode }) {
             <Sparkles size={20} style={{ color: '#C9A227', flexShrink: 0 }} />
             <span>
               {isWork
-                ? 'Software Engineer & Creative Technologist'
+                ? 'Full-Stack Developer & AI/ML Engineer'
                 : '3D Animator & Visual Storyteller'}
             </span>
           </div>
@@ -140,7 +140,7 @@ export default function HeroSection({ activeMode, setActiveMode }) {
             }}
           >
             {isWork
-              ? 'Architecting high-throughput event platforms, WebGL graphics engines, and real-time GPU pipelines with speed and elegance.'
+              ? 'Engineering scalable MERN web applications, custom NLP transformer models (BERT, SpaCy), and real-time computer vision systems.'
               : 'Directing original 3D animated films, character rigging, and cinematic film-strip visual storytelling.'}
           </p>
 

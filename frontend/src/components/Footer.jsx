@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { Copy, Check, ArrowUpRight, Github, Linkedin, Twitter, Mail, MapPin } from 'lucide-react';
+import { Copy, Check, ArrowUpRight, Github, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer({ onOpenContact }) {
   const [copied, setCopied] = useState(false);
-  const email = 'adishjain.work@gmail.com';
+  const email = 'adishjain9009@gmail.com';
+  const phone = '+91 7610759476';
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(email);
@@ -12,10 +13,9 @@ export default function Footer({ onOpenContact }) {
   };
 
   const socialLinks = [
-    { label: 'LinkedIn', url: 'https://linkedin.com/in/adishjain', icon: <Linkedin size={16} /> },
-    { label: 'GitHub', url: 'https://github.com/adishjain', icon: <Github size={16} /> },
-    { label: 'ArtStation', url: 'https://artstation.com/adishjain', icon: <ArrowUpRight size={16} /> },
-    { label: 'Twitter / X', url: 'https://x.com/adishjain', icon: <Twitter size={16} /> },
+    { label: 'LinkedIn', url: 'https://linkedin.com/in/adish-jain-650605248', icon: <Linkedin size={16} /> },
+    { label: 'GitHub', url: 'https://github.com/AdishJain09', icon: <Github size={16} /> },
+    { label: 'Ticket Bazar Live', url: 'https://ticket-bazar.vercel.app', icon: <ArrowUpRight size={16} /> },
   ];
 
   return (
@@ -58,7 +58,7 @@ export default function Footer({ onOpenContact }) {
                 fontFamily: 'Space Grotesk, sans-serif',
               }}
             >
-              ✦ Let's Collaborate
+              ✦ Let's Connect
             </div>
             <h3
               className="font-display"
@@ -69,7 +69,7 @@ export default function Footer({ onOpenContact }) {
                 letterSpacing: '-0.02em',
               }}
             >
-              Have an ambitious project in mind?
+              Building full-stack systems or AI models?
             </h3>
           </div>
 
@@ -122,11 +122,11 @@ export default function Footer({ onOpenContact }) {
                 maxWidth: '320px',
               }}
             >
-              Software Engineer & 3D Animator crafting high-performance code and cinematic animation.
+              Full-Stack Developer & AI/ML Engineer building scalable MERN web applications, computer vision & NLP models.
             </p>
           </div>
 
-          {/* Column 2: Direct Email */}
+          {/* Column 2: Direct Email & Phone */}
           <div style={{ gridColumn: '5 / span 4' }}>
             <div
               style={{
@@ -139,52 +139,80 @@ export default function Footer({ onOpenContact }) {
                 fontFamily: 'Space Grotesk, sans-serif',
               }}
             >
-              Email Direct
+              Contact Direct
             </div>
-            <div
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.75rem',
-                backgroundColor: '#262220',
-                border: '1px solid #3A342F',
-                borderRadius: '9999px',
-                padding: '0.5rem 1rem',
-                marginBottom: '0.75rem',
-              }}
-            >
-              <Mail size={15} style={{ color: '#C9A227' }} />
-              <a
-                href={`mailto:${email}`}
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+              <div
                 style={{
-                  fontSize: '0.875rem',
-                  color: '#F3ECE0',
-                  textDecoration: 'none',
-                  fontWeight: 600,
-                }}
-              >
-                {email}
-              </a>
-              <button
-                onClick={handleCopyEmail}
-                title="Copy Email"
-                style={{
-                  background: 'none',
-                  border: 'none',
-                  color: copied ? '#C9A227' : '#A69C8E',
-                  cursor: 'pointer',
-                  padding: '4px',
-                  display: 'flex',
+                  display: 'inline-flex',
                   alignItems: 'center',
+                  gap: '0.75rem',
+                  backgroundColor: '#262220',
+                  border: '1px solid #3A342F',
+                  borderRadius: '9999px',
+                  padding: '0.5rem 1rem',
+                  width: 'fit-content',
                 }}
               >
-                {copied ? <Check size={16} /> : <Copy size={16} />}
-              </button>
+                <Mail size={15} style={{ color: '#C9A227' }} />
+                <a
+                  href={`mailto:${email}`}
+                  style={{
+                    fontSize: '0.875rem',
+                    color: '#F3ECE0',
+                    textDecoration: 'none',
+                    fontWeight: 600,
+                  }}
+                >
+                  {email}
+                </a>
+                <button
+                  onClick={handleCopyEmail}
+                  title="Copy Email"
+                  style={{
+                    background: 'none',
+                    border: 'none',
+                    color: copied ? '#C9A227' : '#A69C8E',
+                    cursor: 'pointer',
+                    padding: '4px',
+                    display: 'flex',
+                    alignItems: 'center',
+                  }}
+                >
+                  {copied ? <Check size={16} /> : <Copy size={16} />}
+                </button>
+              </div>
+
+              <div
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.75rem',
+                  backgroundColor: '#262220',
+                  border: '1px solid #3A342F',
+                  borderRadius: '9999px',
+                  padding: '0.5rem 1rem',
+                  width: 'fit-content',
+                }}
+              >
+                <Phone size={15} style={{ color: '#C9A227' }} />
+                <a
+                  href={`tel:${phone.replace(/\s+/g, '')}`}
+                  style={{
+                    fontSize: '0.875rem',
+                    color: '#F3ECE0',
+                    textDecoration: 'none',
+                    fontWeight: 600,
+                  }}
+                >
+                  {phone}
+                </a>
+              </div>
             </div>
 
             {copied && (
-              <div style={{ fontSize: '0.75rem', color: '#C9A227' }}>
-                Copied to clipboard!
+              <div style={{ fontSize: '0.75rem', color: '#C9A227', marginTop: '0.5rem' }}>
+                Copied email to clipboard!
               </div>
             )}
           </div>
@@ -202,7 +230,7 @@ export default function Footer({ onOpenContact }) {
                 fontFamily: 'Space Grotesk, sans-serif',
               }}
             >
-              Elsewhere
+              Profiles
             </div>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
               {socialLinks.map((link, idx) => (
@@ -231,7 +259,7 @@ export default function Footer({ onOpenContact }) {
             </ul>
           </div>
 
-          {/* Column 4: Location */}
+          {/* Column 4: Education & Location */}
           <div style={{ gridColumn: '11 / span 2' }}>
             <div
               style={{
@@ -244,19 +272,20 @@ export default function Footer({ onOpenContact }) {
                 fontFamily: 'Space Grotesk, sans-serif',
               }}
             >
-              Based In
+              Education
             </div>
             <div
               style={{
                 display: 'flex',
-                alignItems: 'center',
-                gap: '0.5rem',
+                flexDirection: 'column',
+                gap: '0.4rem',
                 fontSize: '0.875rem',
                 color: '#F3ECE0',
               }}
             >
-              <MapPin size={16} style={{ color: '#C9A227' }} />
-              <span>San Francisco, CA</span>
+              <div style={{ fontWeight: 600 }}>B.Tech CSE (AI/ML)</div>
+              <div style={{ fontSize: '0.8125rem', color: '#A69C8E' }}>Teerthanker Mahaveer University</div>
+              <div style={{ fontSize: '0.78125rem', color: '#C9A227', marginTop: '2px' }}>CGPA 7.75 (2023–2027)</div>
             </div>
           </div>
         </div>
