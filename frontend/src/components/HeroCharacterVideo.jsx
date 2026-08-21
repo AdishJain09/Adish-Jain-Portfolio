@@ -141,6 +141,20 @@ export default function HeroCharacterVideo() {
           zIndex: 2,
         }}
       />
+
+      {/* Lower gradient overlay to hide video watermark/logo */}
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: '140px',
+          background: 'linear-gradient(to top, #1C1917 0%, rgba(28, 25, 23, 0.9) 50%, transparent 100%)',
+          pointerEvents: 'none',
+          zIndex: 2,
+        }}
+      />
     </div>
   );
 }

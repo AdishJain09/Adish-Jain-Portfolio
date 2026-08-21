@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Sparkles, Send } from 'lucide-react';
+import { Send, Layers, Film, User, Cpu } from 'lucide-react';
 
 export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
   const [scrolled, setScrolled] = useState(false);
@@ -24,9 +24,9 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
     };
   }, []);
 
-  const handleToggleMode = (mode) => {
-    setActiveMode(mode);
-    const targetSection = document.getElementById(mode === 'work' ? 'work' : 'reel');
+  const handleNavClick = (sectionId, mode = null) => {
+    if (mode) setActiveMode(mode);
+    const targetSection = document.getElementById(sectionId);
     if (targetSection) {
       targetSection.scrollIntoView({ behavior: 'smooth' });
     }
@@ -41,7 +41,7 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
             ? 'translateX(-50%) scale(0.97)'
             : 'translateX(-50%) translateY(0)'
           : 'translateX(-50%) translateY(-100px)',
-        transition: 'transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease',
+        transition: 'transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1)',
       }}
     >
       <nav className="nav-pill" aria-label="Main Navigation">
@@ -58,13 +58,14 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
             alignItems: 'center',
             gap: '0.4rem',
             letterSpacing: '-0.02em',
+            marginRight: '0.25rem',
           }}
         >
           <span style={{ color: '#C9A227', fontSize: '0.9rem' }}>✦</span>
           <span>Adish.</span>
         </a>
 
-        {/* Center Segmented Toggle Pill */}
+        {/* Center Segmented Navigation Pills */}
         <div
           style={{
             display: 'flex',
@@ -74,12 +75,14 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
             borderRadius: '9999px',
             border: '1px solid #3A342F',
             position: 'relative',
+            gap: '2px',
           }}
         >
+          {/* Work Section */}
           <button
-            onClick={() => handleToggleMode('work')}
+            onClick={() => handleNavClick('work', 'work')}
             style={{
-              padding: '0.35rem 0.95rem',
+              padding: '0.35rem 0.85rem',
               borderRadius: '9999px',
               fontSize: '0.8125rem',
               fontWeight: activeMode === 'work' ? 700 : 500,
@@ -92,10 +95,12 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
           >
             Work
           </button>
+
+          {/* Reel Section */}
           <button
-            onClick={() => handleToggleMode('reel')}
+            onClick={() => handleNavClick('reel', 'reel')}
             style={{
-              padding: '0.35rem 0.95rem',
+              padding: '0.35rem 0.85rem',
               borderRadius: '9999px',
               fontSize: '0.8125rem',
               fontWeight: activeMode === 'reel' ? 700 : 500,
@@ -107,6 +112,44 @@ export default function Navbar({ activeMode, setActiveMode, onOpenContact }) {
             }}
           >
             Reel
+          </button>
+
+          {/* About Section */}
+          <button
+            onClick={() => handleNavClick('about')}
+            style={{
+              padding: '0.35rem 0.85rem',
+              borderRadius: '9999px',
+              fontSize: '0.8125rem',
+              fontWeight: 500,
+              color: '#A69C8E',
+              backgroundColor: 'transparent',
+              border: 'none',
+              transition: 'all 0.25s ease',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#F3ECE0')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = '#A69C8E')}
+          >
+            About
+          </button>
+
+          {/* Skills Section */}
+          <button
+            onClick={() => handleNavClick('skills')}
+            style={{
+              padding: '0.35rem 0.85rem',
+              borderRadius: '9999px',
+              fontSize: '0.8125rem',
+              fontWeight: 500,
+              color: '#A69C8E',
+              backgroundColor: 'transparent',
+              border: 'none',
+              transition: 'all 0.25s ease',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#F3ECE0')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = '#A69C8E')}
+          >
+            Skills
           </button>
         </div>
 
