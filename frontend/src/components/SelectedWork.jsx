@@ -8,7 +8,7 @@ export const CASE_STUDIES = [
     tag: 'AI/ML & NLP',
     year: '2025',
     result: 'Boosted BERT F1-score from 72% to 91% & cut inference latency by 30%',
-    image: '/hyperion.png',
+    image: '/ner_model.jpg',
     tech: ['Python', 'SpaCy', 'Transformers (BERT)', 'Flask API', 'RoBERTa'],
     description:
       'Developed a custom Named Entity Recognition pipeline for Infosys to extract persons, organizations, locations, and custom labels from unstructured text. Fine-tuned transformer models and integrated into a real-time Flask API.',
@@ -20,7 +20,7 @@ export const CASE_STUDIES = [
     tag: 'MERN & FinTech',
     year: '2024–2026',
     result: 'Live production C2C event marketplace handling OAuth & Razorpay checkout',
-    image: '/quantum_flow.png',
+    image: '/ticket_bazar_preview.jpg',
     tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Google OAuth', 'Razorpay'],
     description:
       'Designed and deployed a full-stack C2C ticket resale platform enabling users to create events, manage listings, and securely buy/resell tickets with instant seat verification and webhook handling.',
@@ -32,7 +32,7 @@ export const CASE_STUDIES = [
     tag: 'Computer Vision',
     year: '2025',
     result: '+40% detection speed & reduced manual invigilation effort by 70%',
-    image: '/chroma_shaders.png',
+    image: '/ai_proctoring.jpg',
     tech: ['Python', 'OpenCV', 'Flask', 'YOLO', 'Face Detection'],
     description:
       'Built an intelligent proctoring platform featuring real-time face detection, multi-person monitoring, and instant tab-switch alerts to prevent exam malpractices.',
@@ -44,7 +44,7 @@ export const CASE_STUDIES = [
     tag: 'Full-Stack Systems',
     year: '2026',
     result: 'Integrated node-cron inventory alerts & Razorpay webhook processing',
-    image: '/hero_poster.png',
+    image: '/pizza_delivery.jpg',
     tech: ['React', 'Node.js', 'Express', 'MongoDB Transactions', 'node-cron', 'Razorpay'],
     description:
       'Engineered a 4-role delivery platform for Oasis Infobyte with JWT authentication, real-time 5-state order tracking via polling architecture, and ACID MongoDB transactions.',
