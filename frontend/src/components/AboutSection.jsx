@@ -1,12 +1,34 @@
 import React from 'react';
+import { Award, ShieldCheck, Trophy, Sparkles } from 'lucide-react';
 
 export default function AboutSection() {
   const factPills = [
-    { emoji: '🎓', label: 'B.Tech in CSE (Data Science & AI/ML) @ TMU (CGPA 7.75)' },
+    { emoji: '🎓', label: 'B.Tech CSE (AI/ML) @ TMU (CGPA 7.75)' },
+    { emoji: '🚀', label: 'ISRO Certification (Remote Sensing & Satellite Data)' },
+    { emoji: '📜', label: 'Oracle AI Foundation Certification' },
+    { emoji: '🏆', label: 'Rank < 5000 in Build India Hackathon' },
     { emoji: '💼', label: 'Ex-AI/ML Intern @ Infosys & Web Dev @ Oasis Infobyte' },
-    { emoji: '📜', label: 'Oracle AI Foundation & NPTEL Safe AI Certified (2025)' },
-    { emoji: '🎬', label: 'Creator of Ash & Echo 3D Anime Series' },
-    { emoji: '📍', label: 'India / Open to Global Remote & Onsite Roles' },
+  ];
+
+  const achievements = [
+    {
+      title: 'ISRO Certification',
+      subtitle: 'Indian Space Research Organisation',
+      description: 'Certified in Space Science, Remote Sensing, and Satellite Data Systems processing.',
+      icon: <Sparkles size={20} style={{ color: '#C9A227' }} />,
+    },
+    {
+      title: 'Oracle AI Foundation Certification',
+      subtitle: 'Oracle Cloud Infrastructure',
+      description: 'Certified in fundamental concepts of AI, Machine Learning models, and OCI Services.',
+      icon: <ShieldCheck size={20} style={{ color: '#C9A227' }} />,
+    },
+    {
+      title: 'Build India Hackathon — Top 5000 Rank',
+      subtitle: 'National Tech Competition',
+      description: 'Secured a national rank under 5000 out of over 100,000+ developer participants nationwide.',
+      icon: <Trophy size={20} style={{ color: '#C9A227' }} />,
+    },
   ];
 
   return (
@@ -32,7 +54,7 @@ export default function AboutSection() {
               fontFamily: 'Space Grotesk, sans-serif',
             }}
           >
-            ✦ Background & Story
+            ✦ Background & Achievements
           </div>
           <h2
             className="font-display"
@@ -47,15 +69,17 @@ export default function AboutSection() {
           </h2>
         </div>
 
+        {/* Profile Bio & Fact Pills */}
         <div
           style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(12, 1fr)',
             gap: '2.5rem',
             alignItems: 'center',
+            marginBottom: '4rem',
           }}
         >
-          {/* Portrait Image */}
+          {/* User Uploaded Portrait Image */}
           <div
             className="fade-up"
             style={{
@@ -63,7 +87,7 @@ export default function AboutSection() {
               borderRadius: '20px',
               overflow: 'hidden',
               border: '1px solid #3A342F',
-              boxShadow: '0 20px 40px rgba(0,0,0,0.5)',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.5), 0 0 20px rgba(201, 162, 39, 0.15)',
               backgroundColor: '#262220',
             }}
           >
@@ -96,7 +120,7 @@ export default function AboutSection() {
                 color: '#F3ECE0',
               }}
             >
-              I am a Full-Stack Developer and AI/ML Engineer pursuing my B.Tech in Computer Science & Engineering (Data Science & AI/ML) at Teerthanker Mahaveer University (CGPA 7.75). I specialize in bridging high-performance MERN stack web architectures with applied machine learning (NLP, computer vision) and creative 3D animation.
+              I am a Full-Stack Developer and AI/ML Engineer pursuing my B.Tech in Computer Science & Engineering (Data Science & AI/ML) at Teerthanker Mahaveer University (CGPA 7.75). I specialize in engineering production MERN web applications, applied NLP/computer vision pipelines, and 3D visual storytelling.
             </p>
 
             <p
@@ -106,7 +130,7 @@ export default function AboutSection() {
                 color: '#A69C8E',
               }}
             >
-              Having engineered custom Named Entity Recognition models at <strong>Infosys</strong> and full-stack transaction platforms at <strong>Oasis Infobyte</strong>, I own problems end-to-end — from database schema design and authentication to model fine-tuning (BERT, SpaCy, YOLO) and cloud deployment.
+              Having engineered custom Named Entity Recognition models at <strong>Infosys</strong> and full-stack transaction platforms at <strong>Oasis Infobyte</strong>, I own problems end-to-end — from backend architecture and Razorpay checkout webhooks to model fine-tuning (BERT, SpaCy, YOLO) and cloud deployment.
             </p>
 
             {/* Row of Fact Pills with Emoji */}
@@ -137,16 +161,90 @@ export default function AboutSection() {
             </div>
           </div>
         </div>
+
+        {/* Key Achievements Grid */}
+        <div className="fade-up" style={{ marginTop: '2rem' }}>
+          <div
+            style={{
+              fontSize: '0.8125rem',
+              color: '#C9A227',
+              fontWeight: 700,
+              textTransform: 'uppercase',
+              letterSpacing: '0.15em',
+              marginBottom: '1.25rem',
+              fontFamily: 'Space Grotesk, sans-serif',
+            }}
+          >
+            ✦ Key Achievements & Certifications
+          </div>
+
+          <div
+            data-stagger-parent
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '1.5rem',
+            }}
+          >
+            {achievements.map((item, idx) => (
+              <div
+                key={idx}
+                className="fade-up"
+                style={{
+                  backgroundColor: '#262220',
+                  border: '1px solid #3A342F',
+                  borderRadius: '16px',
+                  padding: '1.5rem',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '0.75rem',
+                  boxShadow: '0 10px 25px rgba(0,0,0,0.3)',
+                  transition: 'border-color 0.3s ease, transform 0.3s ease',
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                  <div
+                    style={{
+                      padding: '0.5rem',
+                      borderRadius: '50%',
+                      backgroundColor: 'rgba(201, 162, 39, 0.12)',
+                      border: '1px solid rgba(201, 162, 39, 0.3)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                    }}
+                  >
+                    {item.icon}
+                  </div>
+                  <div>
+                    <h3
+                      className="font-display"
+                      style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F3ECE0' }}
+                    >
+                      {item.title}
+                    </h3>
+                    <span style={{ fontSize: '0.78125rem', color: '#C9A227', fontWeight: 600 }}>
+                      {item.subtitle}
+                    </span>
+                  </div>
+                </div>
+                <p style={{ fontSize: '0.875rem', color: '#A69C8E', lineHeight: 1.5 }}>
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
 
       <style>{`
         @media (max-width: 900px) {
-          #about .container-custom > div:last-child > div:first-child {
+          #about .container-custom > div:nth-child(2) > div:first-child {
             grid-column: 1 / -1 !important;
             max-width: 320px;
             margin: 0 auto;
           }
-          #about .container-custom > div:last-child > div:last-child {
+          #about .container-custom > div:nth-child(2) > div:last-child {
             grid-column: 1 / -1 !important;
           }
         }

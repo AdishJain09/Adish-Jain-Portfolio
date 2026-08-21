@@ -149,8 +149,8 @@ export default function HeroCharacterVideo() {
           bottom: 0,
           left: 0,
           right: 0,
-          height: '140px',
-          background: 'linear-gradient(to top, #1C1917 0%, rgba(28, 25, 23, 0.9) 50%, transparent 100%)',
+          height: '240px',
+          background: 'linear-gradient(to top, #1C1917 0%, rgba(28, 25, 23, 0.98) 45%, rgba(28, 25, 23, 0.6) 75%, transparent 100%)',
           pointerEvents: 'none',
           zIndex: 2,
         }}
